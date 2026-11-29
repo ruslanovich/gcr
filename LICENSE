@@ -1,0 +1,19 @@
+Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+
+This skill is an adaptation of Google's Engineering Practices documentation:
+https://google.github.io/eng-practices/
+https://github.com/google/eng-practices
+
+Original material: Google Engineering Practices documentation, by Google.
+Original license: Creative Commons Attribution 3.0 Unported.
+The adapted documentation and skill instructions are distributed under the same license.
+
+License deed: https://creativecommons.org/licenses/by/3.0/
+Full legal text: https://creativecommons.org/licenses/by/3.0/legalcode
+
+Changes: reorganized and rewritten for autonomous coding agents; added
+context discovery, local-first style resolution, evidence verification,
+coverage accounting, severity, explicit verdicts and re-review procedures.
+
+No endorsement by Google is implied. Linked third-party materials remain
+subject to their own licenses and are not bundled here.
